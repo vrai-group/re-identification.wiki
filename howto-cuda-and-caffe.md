@@ -75,7 +75,7 @@ $ make runtest
 ## Testing Caffe
 Run the following code to confirm Caffe is working properly:
 ```sh
-$ ./data/mnist/get_mnist.sh;
-$ ./examples/mnist/create_mnist.sh;
-$ ./examples/mnist/train_lenet.sh;
+$ ./data/mnist/get_mnist.sh
+$ ./examples/mnist/create_mnist.sh
+$ ./examples/mnist/train_lenet.sh
 ```
